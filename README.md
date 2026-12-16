@@ -39,3 +39,11 @@ Analog-Clock/
 The project will be deployed using GitHub Pages.
 
 
+## Live Website
+
+[Click here to use CHRONO – Analog Clock](https://gouthamreddy3.github.io/Analog-Clock/)
+
+## GitHub Repository
+
+[View Source Code on GitHub](https://github.com/gouthamreddy3/Analog-Clock)
+

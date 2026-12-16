@@ -1,22 +1,24 @@
-
 # CHRONO – Deployment Documentation
 
 ## 1. Deployment Platform
 GitHub Pages.
 
-## 2. Deployment Process
-1. Upload the project code to a GitHub repository.
-2. Open repository Settings.
-3. Go to Pages.
-4. Select GitHub Actions as the deployment source.
-5. Run the deployment workflow.
-6. Access the website using the GitHub Pages URL.
+## 2. GitHub Repository
+https://github.com/gouthamreddy3/Analog-Clock
 
-## 3. Automatic Deployment
-Whenever new changes are pushed to the main branch, GitHub Actions automatically deploys the updated website.
+## 3. Live Website
+https://gouthamreddy3.github.io/Analog-Clock/
 
-## 4. Project Repository
-Add the GitHub repository link here.
+## 4. Deployment Process
+1. Created a GitHub repository.
+2. Pushed the project files using Git.
+3. Configured GitHub Pages.
+4. Created a GitHub Actions workflow.
+5. Uploaded website files using GitHub Actions.
+6. Successfully deployed the website.
 
-## 5. Live Website
-Add the deployed website link here.
+## 5. Automatic Deployment
+Whenever changes are pushed to the main branch, GitHub Actions automatically builds and deploys the updated website.
+
+## 6. Result
+CHRONO is successfully deployed and accessible through a web browser.
