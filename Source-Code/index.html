@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRONO - Analog Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="top-bar">
+            <h2>CHRONO<span>.</span></h2>
+            <button id="themeBtn" onclick="toggleTheme()">☀️ Light Mode</button>
+        </header>
+
+        <section class="clock-card">
+
+            <p class="label">TIME IS EVERYTHING</p>
+            <h1>Analog Clock</h1>
+
+            <div class="clock">
+                <div class="number number12">12</div>
+                <div class="number number3">3</div>
+                <div class="number number6">6</div>
+                <div class="number number9">9</div>
+
+                <div class="hand hour-hand" id="hourHand"></div>
+                <div class="hand minute-hand" id="minuteHand"></div>
+                <div class="hand second-hand" id="secondHand"></div>
+
+                <div class="center-dot"></div>
+            </div>
+
+            <h3 id="date">Monday, 1 January 2026</h3>
+
+            <p class="description">Every second tells a story.</p>
+
+        </section>
+
+        <footer>
+            <p>CHRONO · Designed to make every moment count.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
